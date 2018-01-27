@@ -19,7 +19,8 @@ echo '12edc0df75bf9abd7f82f821795bcee50f42cb2e5f76a6a281b85732798364ef  db-4.8.3
 `cd db-4.8.30.NC/build_unix/`
 
 *  Note: Do a static build so that it can be embedded into the executable, instead of having to find a .so at runtime
-../dist/configure --enable-cxx --disable-shared --with-pic --prefix=$BDB_PREFIX
+
+`../dist/configure --enable-cxx --disable-shared --with-pic --prefix=$BDB_PREFIX`
 
 make install
 
