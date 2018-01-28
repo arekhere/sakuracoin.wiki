@@ -27,4 +27,4 @@
 
 `../dist/configure --enable-cxx` 
 
-make install
+`make install`
