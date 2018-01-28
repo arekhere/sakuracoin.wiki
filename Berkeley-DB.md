@@ -23,6 +23,8 @@
 
 `../dist/configure --enable-cxx --disable-shared --with-pic --prefix=$BDB_PREFIX`
 
+`make`
+
 * If you do not want a static build
 
 `../dist/configure --enable-cxx` 
