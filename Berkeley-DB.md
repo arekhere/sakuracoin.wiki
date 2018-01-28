@@ -23,12 +23,8 @@
 
 `../dist/configure --enable-cxx --disable-shared --with-pic --prefix=$BDB_PREFIX`
 
+* If you do not want a static build
+
+`../dist/configure --enable-cxx` 
+
 make install
-
-* Configure Mooncoin Core to use our own-built instance of BDB
-
-`cd $ROOT`
-
-`./autogen.sh`
-
-`./configure LDFLAGS="-L${BDB_PREFIX}/lib/" CPPFLAGS="-I${BDB_PREFIX}/include/"`
